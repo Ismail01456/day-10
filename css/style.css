@@ -112,3 +112,43 @@ tbody tr:nth-child(eve){
 tbody tr:hover{
     background-color: #eaf2f8;
 }
+
+/* Portfolio Gallery */
+.portfolio{
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.portfolio h2{
+    margin-bottom: 15px;
+}
+
+.portfolio p{
+    margin-bottom: 30px;
+}
+
+/* Gallery */
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Featured image */
+.gallery .feature{
+    grid-column: span 3;
+}
+
+/* Small screen adjustment */
+@media(max-width: 500px;){
+    .gallery .feature{
+        grid-column: span 1;
+    }
+}
